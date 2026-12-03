@@ -1,0 +1,29 @@
+# Quarto
+/.quarto/
+/_site/
+*_files/
+.quarto_ipynb
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+anaconda_projects/
