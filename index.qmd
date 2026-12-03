@@ -280,7 +280,7 @@ finding, spread_note, implication = [
 
 We set out to learn whether the choice between a cat and a dog is influenced by the time of year, using calendar month as a proxy for season. Our chi-square test of independence produced a test statistic of `{python} f"{chi2:.4f}"` with `{python} dof` degrees of freedom and a p-value of `{python} f"{p_value:.4f}"`. `{python} finding`
 
-@fig-adoptions-by-month and @tbl-adoptions-by-month show why it is important to separate two ideas. Cat and dog licenses rise and fall together over the year. In our sample, `{python} busiest` is the busiest month with `{python} busiest_n` licenses, and `{python} quietest` is the quietest with `{python} quietest_n`. That shared swing in overall volume is not what the chi-square test examines. The test asks whether the cat share of each month's licenses shifts, and in our sample that share ranges from `{python} share_lo`% in `{python} share_lo_month` to `{python} share_hi`% in `{python} share_hi_month`. `{python} spread_note`
+@fig-adoptions-by-month and @tbl-adoptions-by-month show why it is important to separate two ideas. Cat and dog licenses rise and fall together over the year. In our sample, `{python} busiest` is the busiest month with `{python} int(busiest_n)` licenses, and `{python} quietest` is the quietest with `{python} int(quietest_n)`. That shared swing in overall volume is not what the chi-square test examines. The test asks whether the cat share of each month's licenses shifts, and in our sample that share ranges from `{python} int(share_lo)`% in `{python} share_lo_month` to `{python} int(share_hi)`% in `{python} share_hi_month`. `{python} spread_note`
 
 Returning to the questions raised in the introduction, `{python} implication`
 
